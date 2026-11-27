@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bashar Alyousf | Backend Laravel Developer</title>
+<meta name="description" content="Portfolio of Bashar Alyousf, software engineering student and Backend Laravel developer.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+</head><body>
+<header class="nav"><div class="wrap">
+<a class="logo" href="#top">Bashar Alyousf</a>
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="blog.html">Blog</a><a href="#contact">Contact</a>
+<button class="icon" id="theme" aria-label="Toggle theme">◐</button></nav>
+</div></header>
+
+<main id="top">
+<section class="hero" style="border:0"><div class="wrap hero-in"><div>
+<span class="status">Open to work</span>
+<h1>Bashar Alyousf builds the part of the app you never see.</h1>
+<p class="lead">Backend Laravel developer and third-year Software Engineering student at the Syrian Virtual University. I write structured, tested server-side code, and I solve problems for fun on Codeforces.</p>
+<div class="btns"><a class="btn primary" href="assets/cv.pdf" download>Download CV</a><a class="btn" href="https://github.com/Bashar747" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/bashar-alyousf" target="_blank" rel="noopener">LinkedIn</a></div>
+<ul class="routes" style="margin-top:44px">
+<li><a href="#about"><span class="m">GET</span><span class="p">/about</span><span class="d">Training and studies</span></a></li>
+<li><a href="#projects"><span class="m">GET</span><span class="p">/projects</span><span class="d">Two Laravel applications</span></a></li>
+<li><a href="#experience"><span class="m">GET</span><span class="p">/experience</span><span class="d">Darrebni and SVUCPC</span></a></li>
+<li><a href="blog.html"><span class="m">GET</span><span class="p">/blog</span><span class="d">Notes and write-ups</span></a></li>
+<li><a href="#contact"><span class="m">POST</span><span class="p">/contact</span><span class="d">Send me an email</span></a></li>
+</ul>
+</div><img class="avatar" src="assets/profile.jpg" alt="Portrait of Bashar Alyousf"></div></section>
+
+<section id="terminal"><div class="wrap sec"><h2>Terminal</h2><div>
+<p>Ask the portfolio directly. Type a command or press one of the buttons.</p>
+<div class="term" id="term"><div class="out" id="out" aria-live="polite"></div><label class="line"><span class="ps">$</span><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command" placeholder="help"></label></div>
+<div class="chips" id="sugg"></div>
+</div></div></section>
+
+<section id="about"><div class="wrap sec"><h2>About</h2><div>
+<p>I'm a third-year Software Engineering student at the Syrian Virtual University and a back-end developer focused on Laravel. I enjoy designing the parts of an application that have to be right: data models, authorization and business rules.</p>
+<p>I completed a five-month back-end training at Darrebni (PHP, OOP, MVC, Laravel, MySQL, Git, Clean Code), where I built a role-based social network and earned a recommendation from the company's founder for my Laravel skills and teamwork. I then built GeoLogistics on my own, a real-time logistics platform with PostGIS geofencing, WebSockets and a documented REST API.</p>
+<p>I also practise competitive programming on Codeforces and have represented my university twice in SVUCPC, which sharpens how I break problems down.</p>
+<p>I'm looking for a junior or internship Backend Laravel role where I can keep learning and ship reliable code.</p>
+</div></div></section>
+
+<section id="projects"><div class="wrap sec"><h2>Projects</h2><div>
+<input class="search" id="q" type="search" placeholder="Filter by name or technology" aria-label="Filter projects">
+<div class="chips" id="filters" role="group" aria-label="Filter by technology"></div>
+<div id="projects-grid"></div><p id="none" hidden style="color:var(--muted)">No project matches that filter.</p>
+</div></div></section>
+
+<section id="skills"><div class="wrap sec"><h2>Skills</h2><div class="skills">
+<div><h4>Back-end</h4><div class="chips"><span class="chip">PHP</span><span class="chip">Laravel</span><span class="chip">OOP</span><span class="chip">MVC</span><span class="chip">REST APIs</span><span class="chip">Postman</span></div></div>
+<div><h4>Databases</h4><div class="chips"><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">Database design</span></div></div>
+<div><h4>Languages</h4><div class="chips"><span class="chip">C++</span><span class="chip">C#</span><span class="chip">JavaScript</span><span class="chip">PHP</span></div></div>
+<div><h4>Tools</h4><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Linux</span><span class="chip">Bash scripting</span><span class="chip">Clean Code</span></div></div>
+</div></div></section>
+
+<section id="experience"><div class="wrap sec"><h2>Experience</h2><div>
+<ol class="tl">
+<li><h3>Back-end Development Trainee, Darrebni</h3><p>5-month comprehensive training in PHP, OOP, MVC, Laravel, Git, Clean Code, MySQL and Postman. Recommended by Eng. Amr Droubi, Founder and CEO, for strong skills in Laravel, clean code and teamwork.</p>
+<a class="letter" href="assets/recommendation.png" target="_blank"><img src="assets/recommendation.png" alt="Recommendation letter from Darrebni"><small>Open the recommendation letter</small></a></li>
+<li><h3>Competitive programming</h3><p>Active problem solver on Codeforces. Represented the Syrian Virtual University twice in SVUCPC.</p><a href="https://codeforces.com/profile/Bashar_Alyousef" target="_blank" rel="noopener">Codeforces profile</a></li>
+<li><h3>B.Sc. Informatics Engineering, Syrian Virtual University</h3><p>Software Engineering track, currently in the third year.</p></li>
+</ol></div></div></section>
+
+<section id="contact"><div class="wrap sec"><h2>Contact</h2><div>
+<p>I'm looking for a Backend Laravel position. The fastest way to reach me is email.</p>
+<div class="btns"><a class="btn primary" href="mailto:alyousfbashar@gmail.com">alyousfbashar@gmail.com</a><button class="btn" id="copy" type="button">Copy email</button><span class="sr" id="copied" aria-live="polite"></span><a class="btn" href="https://www.linkedin.com/in/bashar-alyousf" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Bashar747" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.instagram.com/bashar53332" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://www.facebook.com/share/1Di7yT9MZR/" target="_blank" rel="noopener">Facebook</a></div>
+</div></div></section>
+</main>
+<footer>© <span id="y"></span> Bashar Alyousf</footer>
+
+<script>
+const PROJECTS=[
+{name:"GeoLogistics",
+ desc:"A real-time logistics and fleet management platform. Customers create and track shipments, dispatchers assign vehicles and drivers, and drivers update their position and delivery status. I designed and built the whole system on my own.",
+ points:[
+  "Four roles (admin, dispatcher, driver, customer) enforced with policies, role middleware and per-role dashboards.",
+  "Live fleet map over WebSockets (Laravel Reverb, Echo, Pusher JS) with private, authorized broadcast channels.",
+  "PostGIS-powered geospatial data and geofencing events, plus smart vehicle suggestion for dispatch.",
+  "Shipment lifecycle with status history, pricing, estimated arrival, payments, ratings and proof of delivery.",
+  "Sanctum REST API with rate limiting, audit logs and auto-generated docs (Scramble); feature tests for the main workflows.",
+  "The UI was designed with the help of AI tools; the back-end, data model, API and real-time layer are my own work."
+ ],
+ img:["assets/geologistics/dashboard.png","assets/geologistics/tracking.png","assets/geologistics/shipment.png","assets/geologistics/drivers.png"],
+ tech:["Laravel 13","Livewire 4","Reverb","PostgreSQL/PostGIS","Sanctum"],
+ url:"https://github.com/Bashar747/geologistics",
+ blog:"blog.html#building-geologistics"},
+{name:"Role-Based Social Network",
+ desc:"A social platform I built on my own during my back-end training at Darrebni, focused on role-based access control for Admins, Coaches and Trainees.",
+ points:[
+  "Custom roles and permissions tables, with middleware-based authorization on every route group.",
+  "Posts with comments, votes, reactions and tags, plus soft delete and archiving.",
+  "Reporting workflow: trainees flag posts, admins review and archive the reports.",
+  "Email verification and profile management with Laravel Breeze, MVC structure and Eloquent relationships."
+ ],
+ img:[],
+ tech:["Laravel 11","PHP","MySQL","Blade","Tailwind CSS"],
+ url:"https://github.com/Bashar747/role-based-social-network"}];
+const grid=document.getElementById("projects-grid"),none=document.getElementById("none"),filters=document.getElementById("filters");
+const base=t=>t.replace(/\/.*$/,"").replace(/\s+\d+$/,"");
+const TAGS=[...new Set(PROJECTS.flatMap(p=>p.tech.map(base)))].sort();
+let tag="",query="";
+function bar(){filters.innerHTML=["All",...TAGS].map(t=>`<button type="button" class="chip" data-tag="${t==="All"?"":t}" aria-pressed="${(t==="All"?"":t)===tag}">${t}</button>`).join("")}
+function draw(){const f=query.toLowerCase();
+const r=PROJECTS.filter(p=>(!tag||p.tech.some(t=>base(t)===tag))&&(p.name+p.desc+p.points.join(" ")+p.tech.join(" ")).toLowerCase().includes(f));
+grid.innerHTML=r.map(p=>`<div class="proj"><h3>${p.name}</h3><p>${p.desc}</p><ul class="points">${p.points.map(x=>`<li>${x}</li>`).join("")}</ul>${p.img&&p.img.length?`<div class="shots">${p.img.map(s=>`<a href="${s}" target="_blank" rel="noopener"><img src="${s}" alt="${p.name} screenshot" loading="lazy"></a>`).join("")}</div>`:""}<div class="chips">${p.tech.map(t=>`<button type="button" class="chip" data-tag="${base(t)}" aria-pressed="${base(t)===tag}">${t}</button>`).join("")}</div><a href="${p.url}" target="_blank" rel="noopener">View on GitHub</a>${p.blog?` · <a href="${p.blog}">Read the write-up</a>`:""}</div>`).join("");none.hidden=r.length>0;bar()}
+document.getElementById("projects").addEventListener("click",e=>{const c=e.target.closest("button.chip");if(!c)return;const t=c.dataset.tag;tag=(t===tag)?"":t;draw()});
+draw();document.getElementById("q").addEventListener("input",e=>{query=e.target.value;draw()});
+document.getElementById("y").textContent=new Date().getFullYear();
+document.getElementById("theme").onclick=()=>{const d=document.documentElement,t=d.dataset.theme==="dark"?"light":"dark";d.dataset.theme=t;try{localStorage.setItem("theme",t)}catch(e){}};
+</script><script src="effects.js"></script><script src="interact.js"></script></body></html>

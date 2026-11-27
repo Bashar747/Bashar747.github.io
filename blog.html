@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blog | Bashar Alyousf</title>
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+</head><body>
+<header class="nav"><div class="wrap"><a class="logo" href="index.html">Bashar Alyousf</a>
+<nav><a href="index.html">Home</a><a href="blog.html">Blog</a><button class="icon" id="theme" aria-label="Toggle theme">◐</button></nav></div></header>
+<main class="wrap" style="padding:56px 24px">
+<div id="list"><h2>Blog</h2>
+<input class="search" id="q" type="search" placeholder="Search posts by title, tag or content…">
+<div class="grid" id="grid"></div><p id="none" hidden style="color:var(--muted)">No posts found.</p></div>
+<article id="view" class="article" hidden></article>
+</main>
+<footer>© <span id="y"></span> Bashar Alyousf</footer>
+<script src="posts.js"></script>
+<script>
+const posts=[...window.POSTS].sort((a,b)=>b.date.localeCompare(a.date));
+const $=id=>document.getElementById(id),esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const text=h=>{const d=document.createElement("div");d.innerHTML=h;return d.textContent};
+function draw(f=""){f=f.toLowerCase();const r=posts.filter(p=>(p.title+p.summary+p.tags.join(" ")+text(p.content)).toLowerCase().includes(f));
+$("grid").innerHTML=r.map(p=>`<a class="card post" href="#${p.slug}" style="color:inherit;text-decoration:none"><div class="post-meta">${p.date}</div><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p><div class="chips">${p.tags.map(t=>`<span class="chip">#${esc(t)}</span>`).join("")}</div></a>`).join("");$("none").hidden=r.length>0}
+function route(){const p=posts.find(x=>x.slug===location.hash.slice(1));
+$("list").hidden=!!p;$("view").hidden=!p;
+if(p){document.title=p.title+" | Bashar Alyousf";$("view").innerHTML=`<a href="#">← All posts</a><h1>${esc(p.title)}</h1><div class="post-meta">${p.date} · ${p.tags.map(t=>"#"+esc(t)).join(" ")}</div>${p.content}`;scrollTo(0,0)}else document.title="Blog | Bashar Alyousf"}
+draw();route();addEventListener("hashchange",route);$("q").addEventListener("input",e=>draw(e.target.value));
+$("y").textContent=new Date().getFullYear();
+$("theme").onclick=()=>{const d=document.documentElement,t=d.dataset.theme==="dark"?"light":"dark";d.dataset.theme=t;try{localStorage.setItem("theme",t)}catch(e){}};
+</script><script src="effects.js"></script></body></html>
