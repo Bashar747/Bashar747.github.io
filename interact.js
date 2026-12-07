@@ -3,8 +3,8 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const EMAIL = "alyousfbashar@gmail.com";
   const about = { role: "Backend Laravel Developer", studying: "Software Engineering, Syrian Virtual University (third year)", training: "Darrebni, 5-month back-end programme", contest: "SVUCPC, represented the university twice" };
-  const skills = { backend: ["PHP", "Laravel", "OOP", "MVC", "REST APIs", "Postman"], databases: ["MySQL", "PostgreSQL", "Database design"], languages: ["C++", "C#", "JavaScript", "PHP"], tools: ["Git", "GitHub", "Linux", "Bash scripting", "Clean Code"] };
-  const experience = [{ title: "Back-end Development Trainee", org: "Darrebni", note: "Recommended by the Founder and CEO" }, { title: "Competitive programming", org: "Codeforces / SVUCPC" }, { title: "B.Sc. Informatics Engineering", org: "Syrian Virtual University" }];
+  const skills = { backend: ["PHP", "Laravel", "Eloquent", "Sanctum", "Reverb (WebSockets)", "Queues", "OOP", "MVC", "REST APIs", "RBAC"], databases: ["MySQL", "PostgreSQL", "PostGIS", "Redis", "Database design"], testing: ["PHPUnit", "Pest", "Postman", "Scramble"], tools: ["Git", "GitHub", "Docker", "Linux", "Bash scripting", "Server deployment", "Clean Code"], frontend: ["Livewire", "Blade", "Tailwind CSS", "Leaflet"], languages: ["PHP", "JavaScript", "C++", "C#"] };
+  const experience = [{ title: "Back-end Development Trainee", org: "Darrebni", period: "Aug 2024 - Jan 2025", note: "Recommended by the Founder and CEO" }, { title: "Competitive programming", org: "Codeforces / SVUCPC", period: "SVUCPC 2023 and 2024", note: "730+ Codeforces problems solved" }, { title: "B.Sc. Informatics Engineering", org: "Syrian Virtual University", period: "Oct 2022 - expected 2029" }];
   const projects = () => PROJECTS.map(p => ({ name: p.name, stack: p.tech, repo: p.url }));
 
   /* 2. Clickable routes show a JSON response */
@@ -34,9 +34,9 @@
     about: () => Object.entries(about).map(([k, v]) => `${k.padEnd(9)} ${esc(v)}`),
     projects: () => PROJECTS.flatMap(p => [`<b>${esc(p.name)}</b>  ${esc(p.tech.join(", "))}`, `  <a href="${p.url}" target="_blank" rel="noopener">${esc(p.url)}</a>`]),
     skills: () => Object.entries(skills).map(([k, v]) => `${k.padEnd(10)} ${esc(v.join(", "))}`),
-    experience: () => experience.map(x => `${esc(x.title)}, ${esc(x.org)}`),
+    experience: () => experience.map(x => `${esc(x.title)}, ${esc(x.org)} (${esc(x.period)})`),
     contact: () => [`email  <a href="mailto:${EMAIL}">${EMAIL}</a>`, `github <a href="https://github.com/Bashar747" target="_blank" rel="noopener">github.com/Bashar747</a>`, `linkedin <a href="https://www.linkedin.com/in/bashar-alyousf" target="_blank" rel="noopener">linkedin.com/in/bashar-alyousf</a>`],
-    cv: () => [`<a href="assets/cv.pdf" target="_blank" rel="noopener">assets/cv.pdf</a>`],
+    cv: () => [`<a href="assets/Bashar_Alyousf_Laravel_Developer_CV.pdf" target="_blank" rel="noopener">assets/Bashar_Alyousf_Laravel_Developer_CV.pdf</a>`],
     theme: () => { $("theme").click(); return ["Theme switched."]; },
     clear: () => { out.innerHTML = ""; return []; }
   };

@@ -77,3 +77,13 @@ button.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-colo
 .proj .points li{margin:6px 0}
 .proj .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
 .proj .shots img{width:100%;border:1px solid var(--line);border-radius:4px;display:block}
+
+.statsec{padding:30px 0}
+.stats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.stats li{border-left:3px solid var(--accent);padding:2px 0 2px 14px}
+.stats strong{display:block;font:600 34px/1.1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:-.03em}
+.stats span{color:var(--muted);font-size:14px}
+.proj .meta,.when{font:500 13px "JetBrains Mono",ui-monospace,monospace;color:var(--muted);margin:0 0 8px}
+.tl p.when{margin:0 0 8px}
+@media(max-width:800px){.stats{grid-template-columns:repeat(2,1fr)}.stats strong{font-size:28px}}
+#projects-grid{margin-top:20px}
